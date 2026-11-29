@@ -403,6 +403,82 @@
       font-size: 0.97rem;
     }
 
+    /* RECENT WORK */
+
+    .recent-work {
+      padding: 55px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .recent-work .section-heading { margin-bottom: 24px; }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      align-items: start;
+    }
+
+    .work-card {
+      min-width: 0;
+      padding: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .work-card h3 { font-size: 1.2rem; margin-bottom: 6px; }
+    .work-card > p { color: var(--gray); font-size: .95rem; margin-bottom: 16px; }
+
+    .work-photos {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .work-photos figure { min-width: 0; }
+    .work-photos figcaption { font-size: .8rem; font-weight: 700; margin-bottom: 6px; }
+    .work-after-label { color: var(--green); }
+
+    .work-photo-link {
+      display: block;
+      border-radius: 8px;
+    }
+
+    .work-photo-link img {
+      display: block;
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .work-photo-link .work-install-before { object-position: center 64%; }
+    .work-photo-link .work-repair-before { object-position: center 44%; }
+
+    .work-interior { margin-top: 14px; }
+    .work-interior summary {
+      width: fit-content;
+      padding: 8px 0;
+      color: var(--green);
+      cursor: pointer;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+    .work-interior summary:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; }
+    .work-interior .work-photo-link { max-width: 280px; margin-top: 8px; }
+    .work-interior img { object-fit: contain; height: 160px; background: var(--black); }
+
+    @media (max-width: 850px) {
+      .work-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 580px) {
+      .work-card { padding: 16px; }
+      .work-photo-link img { height: 130px; }
+      .work-interior img { height: 160px; }
+    }
+
     /* ABOUT */
 
     .about-grid {
@@ -922,6 +998,60 @@
   </div>
 </section>
 
+
+<section class="recent-work" id="recent-work" aria-labelledby="work-heading">
+  <div class="container">
+    <div class="section-heading">
+      <small>Our Recent Work</small>
+      <h2 id="work-heading">See the difference.</h2>
+      <p>Before-and-after photos from our jobs. Tap any photo to view it full size in a new tab.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work-card" aria-labelledby="work-install-heading">
+        <h3 id="work-install-heading">Two-door installation</h3>
+        <p>From open bays to two new sectional doors with windows.</p>
+        <div class="work-photos">
+          <figure>
+            <figcaption>Before</figcaption>
+            <a class="work-photo-link" href="./two-bay-before.jpg" target="_blank" rel="noopener" aria-label="View two-door installation before photo, full size (opens in a new tab)">
+              <img class="work-install-before" src="./two-bay-before.jpg" alt="Two open door bays in a gray metal-sided building before installation" width="2880" height="3840" loading="lazy" />
+            </a>
+          </figure>
+          <figure>
+            <figcaption class="work-after-label">After · Outside</figcaption>
+            <a class="work-photo-link" href="./two-bay-after-outside.jpg" target="_blank" rel="noopener" aria-label="View two-door installation exterior after photo, full size (opens in a new tab)">
+              <img src="./two-bay-after-outside.jpg" alt="Two installed gray sectional doors, each with a row of three windows" width="1280" height="960" loading="lazy" />
+            </a>
+          </figure>
+        </div>
+        <details class="work-interior">
+          <summary>View inside after installation</summary>
+          <a class="work-photo-link" href="./two-bay-after-inside.jpg" target="_blank" rel="noopener" aria-label="View two-door installation interior after photo, full size (opens in a new tab)">
+            <img src="./two-bay-after-inside.jpg" alt="Interior view of both installed doors and overhead tracks" width="1280" height="960" loading="lazy" />
+          </a>
+        </details>
+      </article>
+      <article class="work-card" aria-labelledby="work-repair-heading">
+        <h3 id="work-repair-heading">Garage door transformation</h3>
+        <p>A damaged door before service and the finished result.</p>
+        <div class="work-photos">
+          <figure>
+            <figcaption>Before</figcaption>
+            <a class="work-photo-link" href="./garage-repair-before.png" target="_blank" rel="noopener" aria-label="View damaged garage door before photo, full size (opens in a new tab)">
+              <img class="work-repair-before" src="./garage-repair-before.png" alt="White garage door with buckled panels and an uneven bottom edge" width="1152" height="1536" loading="lazy" />
+            </a>
+          </figure>
+          <figure>
+            <figcaption class="work-after-label">After</figcaption>
+            <a class="work-photo-link" href="./garage-repair-after.png" target="_blank" rel="noopener" aria-label="View finished garage door after photo, full size (opens in a new tab)">
+              <img src="./garage-repair-after.png" alt="White garage door with straight panels closed evenly in the opening" width="1536" height="1152" loading="lazy" />
+            </a>
+          </figure>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section id="about">
   <div class="container">
