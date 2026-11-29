@@ -496,6 +496,54 @@
 
     /* GOOGLE REVIEWS */
 
+    .review-strip {
+      padding: 18px 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--dark);
+    }
+
+    .review-strip .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      text-align: center;
+    }
+
+    .review-strip a {
+      color: var(--green);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .review-strip .review-stars { margin: 0; }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .review-card {
+      margin: 0;
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .review-card blockquote { margin: 0 0 18px; }
+    .review-card figcaption { color: var(--gray); font-size: .9rem; }
+    .review-card strong { color: var(--white); }
+    .review-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+
+    @media (max-width: 580px) {
+      .review-grid { grid-template-columns: 1fr; }
+      .review-card { padding: 20px; }
+    }
+
     .reviews {
       padding: 55px 0;
       border-top: 1px solid var(--border);
@@ -777,6 +825,14 @@
 </section>
 
 
+<aside class="review-strip" aria-label="Customer feedback">
+  <div class="container">
+    <span class="review-stars" aria-label="Five stars">★★★★★</span>
+    <strong>5-star feedback from our customers</strong>
+    <a href="#reviews">Read customer reviews</a>
+  </div>
+</aside>
+
 <section class="services" id="services">
   <div class="container">
 
@@ -985,10 +1041,35 @@
     <div class="reviews-box">
       <div class="reviews-copy">
         <div class="review-stars" aria-label="Five stars">★★★★★</div>
-        <h2 id="reviews-heading">5-star service. Thank you for the support.</h2>
-        <p>Your feedback means a lot to our family-owned business. Had a garage door repaired or installed by 1upDoors? Share your experience on Google.</p>
+        <h2 id="reviews-heading">Real customers. Five-star feedback.</h2>
+        <p>See what customers have shared about 1upDoors on Google.</p>
       </div>
       <a href="https://g.page/r/CZLSy1vapQW-EAE/review" class="btn btn-primary" target="_blank" rel="noopener noreferrer" aria-label="Leave a Google review (opens in a new tab)">Leave a Google review</a>
+    </div>
+    <div class="review-grid">
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote><p>Justin did me a solid ! My garage door looks amazing and runs so smoothly. The quality was top notch, I highly recommend 1updoors inc.</p></blockquote>
+        <figcaption><strong>Jeremy Catenacci</strong> · Google review</figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote><p>This company is by far the best on any needs for your garage door. They're honest, the workmanship and knowledge is by far the best than any company around.</p></blockquote>
+        <figcaption><strong>Kim Stephens</strong> · Google review</figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote><p>Justin and his partner were amazing! Attention detail, very clean and professional when installing our commercial sized doors. We won’t use anyone else.</p></blockquote>
+        <figcaption><strong>AS</strong> · Google review</figcaption>
+      </figure>
+      <figure class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <blockquote><p>The very best! Highly recommend these guys. Great communication was prompt friendly and very knowledgeable. Did not charge retail pricing.</p></blockquote>
+        <figcaption><strong>B C</strong> · Google review</figcaption>
+      </figure>
+    </div>
+    <div class="review-links">
+      <a href="https://maps.app.goo.gl/rK2P45beqcGwXhoYA" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-label="Read reviews on Google (opens in a new tab)">Read reviews on Google</a>
     </div>
   </div>
 </section>
